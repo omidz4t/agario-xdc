@@ -1,0 +1,4 @@
+node_modules/
+dist/
+*.xdc
+package-lock.json

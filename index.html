@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta name="description" content="Agar.xdc - Multiplayer cell eating game for webxdc">
+  <title>Agar.xdc</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Start Menu -->
+  <div id="start-menu" class="screen active">
+    <div class="menu-card">
+      <div class="menu-logo">🧫</div>
+      <h1>Agar<span class="xdc-tag">.xdc</span></h1>
+      <p class="menu-sub">Eat or be eaten — in your chat</p>
+      <div class="color-row" id="color-row"></div>
+      <button id="play-btn" class="play-btn">Play</button>
+    </div>
+  </div>
+
+  <!-- Game -->
+  <div id="game-screen" class="screen">
+    <canvas id="game-canvas"></canvas>
+    <div id="leaderboard" class="leaderboard">
+      <div class="lb-title">Leaderboard</div>
+      <ol id="lb-list"></ol>
+    </div>
+    <div id="score-bar" class="score-bar">
+      <span id="score-val">Score: 0</span>
+    </div>
+    <!-- Death overlay -->
+    <div id="death-overlay" class="death-overlay hidden">
+      <div class="death-card">
+        <div class="death-icon">💀</div>
+        <div class="death-text">You were eaten!</div>
+        <button id="respawn-btn" class="play-btn">Play Again</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="webxdc.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

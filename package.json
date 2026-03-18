@@ -1,0 +1,13 @@
+{
+  "name": "agario-xdc",
+  "version": "1.0.0",
+  "description": "Agar.io clone for webxdc (Delta Chat)",
+  "scripts": {
+    "dev": "webxdc-dev run .",
+    "build": "mkdir -p dist && rm -f dist/agario.xdc && zip -j dist/agario.xdc index.html style.css game.js manifest.toml icon.png",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "@webxdc/webxdc-dev": "^0.21.0"
+  }
+}
