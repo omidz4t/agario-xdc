@@ -287,6 +287,11 @@ function update() {
       me.mass += Math.round(p.mass * 0.8);
       p.alive = false;
       sendKill(addr);
+      // Post to Delta Chat conversation
+      window.webxdc.sendUpdate({
+        payload: { type: "eaten", eater: me.name, victim: p.name },
+        info: "🍽️ " + me.name + " ate " + p.name + "!",
+      }, "");
     }
   }
 
